@@ -287,6 +287,16 @@
             }
         }
     </style>
+<style id="soulburg-product-layout">
+.hero-content{display:flex;flex-direction:column;align-items:center;gap:1.1rem;max-width:min(760px,100%)}
+.hero-content h1,.hero-content p{margin:0;overflow-wrap:anywhere}.hero-content .hero-btn{flex:none;align-self:center;margin:0}
+.hero-slide{pointer-events:none}.hero-slide.active{pointer-events:auto}.slider-dots{z-index:2}
+.product-quote{display:inline-block;margin-top:1.125rem;color:var(--primary);font-weight:650;text-decoration:underline;text-underline-offset:.2em}
+.contact-info a{color:inherit;text-decoration:underline}
+@media(max-width:600px){.hero-content{gap:.85rem}.hero-content h1{font-size:clamp(1.65rem,6.7vw,2rem)}
+.hero-content p{font-size:.95rem;line-height:1.55}.hero-content .hero-btn{padding:.7rem 1.35rem}
+.top-notice{padding:.35rem .6rem;font-size:.75rem;line-height:1.35}.section-title{font-size:clamp(1.5rem,6vw,2rem);line-height:1.25}}
+</style>
 </head>
 <body>
     <!-- 顶部通知条 -->
@@ -334,38 +344,25 @@
     </section>
 
     <!-- 产品分类 -->
-    <section class="section" id="products">
-        <h2 class="section-title">Our Product Range</h2>
-        <div class="product-grid">
-            <div class="product-card">
-                <div class="product-img castle"></div>
-                <div class="product-info">
-                    <h3>Inflatable Castles & Slides</h3>
-                    <p>Commercial-grade inflatable bouncers, water slides, obstacle courses, made from 0.55mm PVC tarpaulin, fire-retardant, customizable size and theme.</p>
-                    <span class="product-tag">PVC Material</span>
-                    <span class="product-tag">Custom Logo</span>
-                </div>
-            </div>
-            <div class="product-card">
-                <div class="product-img ride"></div>
-                <div class="product-info">
-                    <h3>Outdoor Amusement Rides</h3>
-                    <p>Ferris wheels, carousel, swing rides, bumper cars, playground equipment for parks, malls and family entertainment centers.</p>
-                    <span class="product-tag">CE Certified</span>
-                    <span class="product-tag">2-Year Warranty</span>
-                </div>
-            </div>
-            <div class="product-card">
-                <div class="product-img auto"></div>
-                <div class="product-info">
-                    <h3>Auto Parts & Accessories</h3>
-                    <p>Replacement parts for passenger vehicles and commercial trucks, high-quality aftermarket components, OEM available, bulk order discount.</p>
-                    <span class="product-tag">OEM Available</span>
-                    <span class="product-tag">Bulk Discount</span>
-                </div>
-            </div>
-        </div>
-    </section>
+    <!-- soulburg-product-editor:eyJ0aXRsZSI6Ik91ciBQcm9kdWN0IFJhbmdlIiwiZGVzY3JpcHRpb24iOiJTZW5kIHVzIHlvdXIgcmVxdWlyZW1lbnRzLCB3ZSB3aWxsIHJlcGx5IHdpdGhpbiAxMiBob3VycyB3aXRoIGRldGFpbGVkIHByaWNlIGxpc3QuIiwiZW1haWwiOiJzYWxlc0Bzb3VsYnVyZy5jb20iLCJ3aGF0c2FwcCI6Iis4NiBYWFggWFhYWCBYWFhYIiwicXVvdGUiOiJHZXQgUXVvdGUiLCJjYXJkcyI6W3sibmFtZSI6IkluZmxhdGFibGUgQ2FzdGxlcyAmIFNsaWRlcyIsInRleHQiOiJDb21tZXJjaWFsLWdyYWRlIGluZmxhdGFibGUgYm91bmNlcnMsIHdhdGVyIHNsaWRlcywgb2JzdGFjbGUgY291cnNlcywgbWFkZSBmcm9tIDAuNTVtbSBQVkMgdGFycGF1bGluLCBmaXJlLXJldGFyZGFudCwgY3VzdG9taXphYmxlIHNpemUgYW5kIHRoZW1lLiIsImltYWdlIjoiaHR0cHM6Ly9ha2EuZG91YmFvY2RuLmNvbS9zL0hGRWRaRmQ5NXQiLCJ0YWdzIjoiUFZDIE1hdGVyaWFsLCBDdXN0b20gTG9nbyIsInZpc2libGUiOiIxIn0seyJuYW1lIjoiT3V0ZG9vciBBbXVzZW1lbnQgUmlkZXMiLCJ0ZXh0IjoiRmVycmlzIHdoZWVscywgY2Fyb3VzZWwsIHN3aW5nIHJpZGVzLCBidW1wZXIgY2FycywgcGxheWdyb3VuZCBlcXVpcG1lbnQgZm9yIHBhcmtzLCBtYWxscyBhbmQgZmFtaWx5IGVudGVydGFpbm1lbnQgY2VudGVycy4iLCJpbWFnZSI6Imh0dHBzOi8vYWthLmRvdWJhb2Nkbi5jb20vcy9NUFVYS0VSZ0k2IiwidGFncyI6IkNFIENlcnRpZmllZCwgMi1ZZWFyIFdhcnJhbnR5IiwidmlzaWJsZSI6IjEifSx7Im5hbWUiOiJBdXRvIFBhcnRzICYgQWNjZXNzb3JpZXMiLCJ0ZXh0IjoiUmVwbGFjZW1lbnQgcGFydHMgZm9yIHBhc3NlbmdlciB2ZWhpY2xlcyBhbmQgY29tbWVyY2lhbCB0cnVja3MsIGhpZ2gtcXVhbGl0eSBhZnRlcm1hcmtldCBjb21wb25lbnRzLCBPRU0gYXZhaWxhYmxlLCBidWxrIG9yZGVyIGRpc2NvdW50LiIsImltYWdlIjoiaHR0cHM6Ly9ha2EuZG91YmFvY2RuLmNvbS9zL3Q2Mll1RENpVGIiLCJ0YWdzIjoiT0VNIEF2YWlsYWJsZSwgQnVsayBEaXNjb3VudCIsInZpc2libGUiOiIxIn1dfQ== -->
+<section class="section" id="products"><h2 class="section-title">Our Product Range</h2><div class="product-grid"><div class="product-card">
+    
+    <img class="product-img" src="https://aka.doubaocdn.com/s/HFEdZFd95t" alt="Inflatable Castles &amp; Slides" style="width:100%;object-fit:cover;display:block" loading="lazy">
+    <div class="product-info"><h3>Inflatable Castles &amp; Slides</h3><p>Commercial-grade inflatable bouncers, water slides, obstacle courses, made from 0.55mm PVC tarpaulin, fire-retardant, customizable size and theme.</p>
+    <span class="product-tag">PVC Material</span> <span class="product-tag">Custom Logo</span>
+    <div><a class="product-quote" href="#contact" aria-label="Get Quote — Inflatable Castles &amp; Slides">Get Quote</a></div></div></div>
+<div class="product-card">
+    
+    <img class="product-img" src="https://aka.doubaocdn.com/s/MPUXKERgI6" alt="Outdoor Amusement Rides" style="width:100%;object-fit:cover;display:block" loading="lazy">
+    <div class="product-info"><h3>Outdoor Amusement Rides</h3><p>Ferris wheels, carousel, swing rides, bumper cars, playground equipment for parks, malls and family entertainment centers.</p>
+    <span class="product-tag">CE Certified</span> <span class="product-tag">2-Year Warranty</span>
+    <div><a class="product-quote" href="#contact" aria-label="Get Quote — Outdoor Amusement Rides">Get Quote</a></div></div></div>
+<div class="product-card">
+    
+    <img class="product-img" src="https://aka.doubaocdn.com/s/t62YuDCiTb" alt="Auto Parts &amp; Accessories" style="width:100%;object-fit:cover;display:block" loading="lazy">
+    <div class="product-info"><h3>Auto Parts &amp; Accessories</h3><p>Replacement parts for passenger vehicles and commercial trucks, high-quality aftermarket components, OEM available, bulk order discount.</p>
+    <span class="product-tag">OEM Available</span> <span class="product-tag">Bulk Discount</span>
+    <div><a class="product-quote" href="#contact" aria-label="Get Quote — Auto Parts &amp; Accessories">Get Quote</a></div></div></div></div></section>
 
     <!-- 优势 -->
     <section class="section features" id="advantages">
@@ -395,19 +392,12 @@
     </section>
 
     <!-- 联系我们 -->
-    <section class="section contact" id="contact">
-        <h2>Get Your Free Quote Today</h2>
-        <p>Send us your requirements, we will reply within 12 hours with detailed price list.</p>
-        <div class="contact-info">
-            <div>📧 Email: sales@soulburg.com</div>
-            <div>💬 WhatsApp: +86 XXX XXXX XXXX</div>
-        </div>
-    </section>
+    <section class="section contact" id="contact"><h2>Get Your Free Quote Today</h2><p>Send us your requirements, we will reply within 12 hours with detailed price list.</p>
+      <div class="contact-info"><div>📧 Email: <a href="mailto:sales@soulburg.com">sales@soulburg.com</a></div>
+      </div></section>
 
-    <!-- WhatsApp悬浮按钮，后面替换成你的号 -->
-    <a href="https://wa.me/86XXXXXXXXXX" class="whatsapp-float" target="_blank" rel="noopener">
-        💬
-    </a>
+    
+    
     <script>
         const slides = document.querySelectorAll('.hero-slide');
         const dots = document.querySelectorAll('.dot');
@@ -424,5 +414,5 @@
         });
         setInterval(() => showSlide(current + 1), 4000);
     </script>
-</body>
+<!-- soulburg-product-release:c008f4887918dedd3d122f1d107d8247c0c1614c105edd5bf1d24cb634f9b3b3 --></body>
 </html>
